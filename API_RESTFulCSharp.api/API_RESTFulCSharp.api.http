@@ -1,0 +1,6 @@
+@API_RESTFulCSharp.api_HostAddress = http://localhost:5078
+
+GET {{API_RESTFulCSharp.api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

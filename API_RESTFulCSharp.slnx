@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="APIRESTful.Tests/APIRESTful.Tests.csproj" />
+  <Project Path="API_RESTFulCSharp.api/API_RESTFulCSharp.api.csproj" />
+</Solution>
